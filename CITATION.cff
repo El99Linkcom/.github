@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "El99Link Research and Technologies LTD — Scientific Software & Enterprise Platforms"
+message: "If you use El99Link Research and Technologies LTD software, workbenches, or datasets in your research, please cite the relevant platform or this organization metadata."
+type: software
+authors:
+  - family-names: "Sarkodie"
+    given-names: "Samuel Asumadu"
+    email: "samuel.sarkodie@el99link.com"
+    affiliation: "El99Link Research and Technologies LTD, Kumasi, Ghana"
+    orcid: "https://orcid.org/0000-0001-5035-5983"
+  - family-names: "Owusu"
+    given-names: "Phebe Asantewaa"
+    affiliation: "El99Link Research and Technologies LTD, Kumasi, Ghana"
+url: "https://el99link.com"
+contact:
+  - email: "info@el99link.com"
+    name: "El99Link Research and Technologies LTD"
+keywords:
+  - "climate finance"
+  - "econometrics"
+  - "energy security"
+  - "reproducible research"
+  - "Ghana"

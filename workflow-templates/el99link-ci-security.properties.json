@@ -1,0 +1,6 @@
+{
+  "name": "El99Link CI & Hygiene Check",
+  "description": "Standard El99Link Research and Technologies LTD CI, lint, and secret-hygiene workflow.",
+  "iconName": "octicon shield-check",
+  "categories": ["JavaScript", "Continuous integration"]
+}

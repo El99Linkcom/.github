@@ -1,0 +1,19 @@
+name: Research / Feature Proposal
+description: Propose a new econometric method, dataset connector, or platform capability.
+title: "[Proposal]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary & Research Motivation
+      description: Describe the proposed feature, methodology, or institutional use case.
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Academic References or Benchmarks (optional)
+      description: Link relevant papers, DOIs, or reference implementations.
+    validations:
+      required: false

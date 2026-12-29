@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Corporate Portal & Partnership Inquiries
+    url: https://el99link.com
+    about: Request a commercial enterprise license, institutional pilot, or custom research calibration.
+  - name: Cryptographic Seal & License Verification
+    url: https://verify.el99link.com
+    about: Verify an El99Link Ops cryptographic seal or commercial license certificate.

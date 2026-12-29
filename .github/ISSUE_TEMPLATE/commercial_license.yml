@@ -1,0 +1,34 @@
+name: Commercial Enterprise License Inquiry
+description: Request a Commercial Enterprise License, multi-seat key, or institutional pilot from El99Link LTD.
+title: "[Commercial License]: "
+labels: ["commercial-licensing"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For confidential RFPs or immediate invoicing, you may also email **info@el99link.com** or submit directly via **https://el99link.com**.
+  - type: input
+    id: organization
+    attributes:
+      label: Organization / Institution Name
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Target Platform / Suite
+      options:
+        - El99Link Ops (Desktop & Sovereign Governance)
+        - Meridian Spatial Finance / Sovereign Cascade
+        - ExergiaLab / EcoPlanet / Aquifer-EWS
+        - ARDLFlex / paneldml / PICE 2.0 / EcoPolyglot
+        - Custom Institutional Calibration / Multi-Platform Suite
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Deployment Scope & Seat Count
+      description: Number of workstations/seats, deployment timeline, and any custom SLA requirements.
+    validations:
+      required: true

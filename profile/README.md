@@ -15,6 +15,19 @@
 [![Contact](https://img.shields.io/badge/Email-info%40el99link.com-0f766e?style=flat-square)](mailto:info@el99link.com)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--5035--5983-a6ce39?style=flat-square)](https://orcid.org/0000-0001-5035-5983)
 
+<br />
+
+<a href="https://el99link.com">
+  <img src="../assets/og-card.png" alt="El99Link Research and Technologies LTD — Sovereign Research Software & Platforms" width="760" />
+</a>
+
+<p>
+  <a href="../SECURITY.md">Security Policy</a> ·
+  <a href="../CONTRIBUTING.md">Contributing &amp; CLA</a> ·
+  <a href="../SUPPORT.md">Support &amp; Commercial Licensing</a> ·
+  <a href="../CITATION.cff">Citation Metadata</a>
+</p>
+
 </div>
 
 ---

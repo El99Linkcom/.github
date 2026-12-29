@@ -1,0 +1,37 @@
+name: El99Link CI & Hygiene Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  hygiene-and-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check for forbidden private or secret files
+        run: |
+          if git ls-files | grep -E '(\.env($|\.)|vendor-keys/|\.pem$|\.key$|transcript|antigravity)'; then
+            echo "Forbidden private or secret file detected in tracked tree."
+            exit 1
+          fi
+
+      - name: Setup Node.js (if package.json exists)
+        if: hashFiles('package.json') != ''
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run npm lint/test if configured
+        if: hashFiles('package.json') != ''
+        run: |
+          npm ci --ignore-scripts || npm install --ignore-scripts
+          npm run lint --if-present
+          npm test --if-present
